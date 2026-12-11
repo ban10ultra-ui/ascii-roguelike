@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — The ASCII Roguelike</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar"></header>
+  <div id="statusbar"></div>
+  <div id="main">
+    <section id="mapwrap" aria-label="ASCII map of the current region">
+      <div id="map"></div>
+      <div id="choice"></div>
+    </section>
+    <aside id="panel" aria-label="Quest, clue, gear and hunter intents"></aside>
+  </div>
+  <footer id="footer">
+    <div id="log" aria-label="Run log"></div>
+    <div id="buttons">
+      <button id="btnBrace" type="button">Brace [Space]</button>
+      <button id="btnThrow" type="button">Throw stone [T]</button>
+      <button id="btnPotion" type="button">Potion [1]</button>
+      <button id="btnOil" type="button">Oil [2]</button>
+      <button id="btnTorch" type="button">Raise Torch [3]</button>
+      <button id="btnHelp" type="button">Help [?]</button>
+      <button id="btnRestart" type="button">Restart [R]</button>
+    </div>
+    <div id="controls"><b>Arrows/WASD</b> move · bump = strike · <b>Shift+move</b> push · <b>Space</b> brace · <b>T</b> throw · <b>1</b> potion · <b>2</b> oil · <b>3</b> torch · <b>G</b> pick up/read · <b>?</b> help · click a neighbouring tile to move</div>
+    <div id="credits">Art: original ASCII glyphs and colours drawn in code by ban10ultra-ui (@ban-10) — no external art packs used. Hand-written ES modules, no libraries, plays offline. Permadeath: death ends the run, and the run reports its outcome.</div>
+  </footer>
+</div>
+<div id="overlay"></div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
